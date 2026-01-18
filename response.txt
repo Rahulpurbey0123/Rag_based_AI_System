@@ -1,0 +1,11 @@
+I'd be happy to help with your Complete Machine Learning course!
+
+To clarify, I'll do my best to answer your questions based on the provided video subtitle chunks.
+
+Regarding your question about where sklearn is taught, I can help. From what I understand, you're looking for information on when and where sklearn is covered in the course.
+
+From the given video chunks, it seems that sklearn is mentioned briefly at the very beginning of the session (around 0:11 seconds). However, since I don't have access to the actual videos, I can suggest a few options to help you find more information:
+
+If you'd like to know more about where and when sklearn is covered in detail, I recommend checking out video [1]. According to the subtitle chunk, it starts at 0:00 seconds and ends at approximately 11:52 seconds. You can try watching this part of the video to get a better understanding of how sklearn is introduced in the course.
+
+Please let me know if there's anything else I can help you with or if you have any further questions related to the course material!
